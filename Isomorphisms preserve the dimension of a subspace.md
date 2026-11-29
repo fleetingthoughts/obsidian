@@ -11,3 +11,4 @@ Let $V$ and $W$ be finite-dimensional vector spaces and $T: V \to W$ be an isomo
 - Select a basis $\beta$ for $V_0$ and demonstrate that the image $T(\beta)$ spans $T(V_0)$.
 - Apply the injectivity of the isomorphism $T$ to establish that $T(\beta)$ is linearly independent.
 - Conclude that $T(\beta)$ is a basis for $T(V_0)$, which yields $\dim(V_0) = \dim(T(V_0))$
+<!--SR:!fsrs,2026-12-07T04:34:53.812Z,8,8.2956,1,2,1,0,0,2026-11-29T04:34:53.812Z-->
