@@ -12,3 +12,4 @@ Prove: If $V$ is a finite-dimensional inner product space, $\beta = \{v_1, \dots
     $$A_{ji} = \langle T(v_i), v_j \rangle \quad \text{and} \quad B_{ij} = \langle T^*(v_j), v_i \rangle$$
 - Apply conjugate symmetry and the defining property of the adjoint to $B_{ij}$:$$\begin{aligned} B_{ij} &= \langle T^*(v_j), v_i \rangle \\ &= \overline{\langle v_i, T^*(v_j) \rangle} \\ &= \overline{\langle T(v_i), v_j \rangle} \end{aligned}$$
 - Substitute $A_{ji} = \langle T(v_i), v_j \rangle$ to obtain $B_{ij} = \overline{A_{ji}} = (A^*)_{ij}$ for all $i, j$, proving $[T^*]_\beta = ([T]_\beta)^*$.
+<!--SR:!fsrs,2026-12-11T03:47:46.302Z,8,8.2956,1,2,1,0,0,2026-12-03T03:47:46.302Z-->

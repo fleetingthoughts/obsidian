@@ -12,3 +12,4 @@ Prove: In an inner product space, $\vert{}x + y\vert{} \le \vert{}x\vert{} + \ve
 - Bound the real part: $2 \text{Re}\langle x, y \rangle \le 2\vert{}\langle x, y \rangle\vert{}$.
 - Apply the Cauchy-Schwarz inequality to substitute $\vert{}\langle x, y \rangle\vert{} \le \vert{}x\vert{} \vert{}y\vert{}$.
 - Factor the bounded expression into $(\vert{}x\vert{} + \vert{}y\vert{})^2$ and take the square root.
+<!--SR:!fsrs,2026-12-03T03:39:39.781Z,0,2.3065,2.11810397,1,1,0,1,2026-12-03T03:29:39.781Z-->
