@@ -12,3 +12,4 @@ Prove: In an inner product space, $\vert{}\langle x, y \rangle\vert{} = \vert{}x
 - Construct scalar projection $a = \frac{\langle x, y \rangle}{\vert{}y\vert{}^2}$ and orthogonal component $z = x - ay$.
 - Verify orthogonality: $\langle z, y \rangle = 0$.
 - Apply Pythagorean theorem to $x = ay + z$, substitute equality assumption, forcing $\vert{}z\vert{}^2 = 0$, yielding $x = ay$.
+<!--SR:!fsrs,2026-12-03T04:10:32.074Z,0,0.212,6.4133,1,1,0,0,2026-12-03T04:09:32.074Z-->

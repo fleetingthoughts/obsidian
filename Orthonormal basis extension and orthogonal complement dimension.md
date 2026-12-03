@@ -11,3 +11,4 @@ Prove: Suppose $S = \{v_1, v_2, \dots, v_k\}$ is an orthonormal set in an $n$-di
 - Apply Gram–Schmidt (which leaves $v_1, \dots, v_k$ fixed by orthogonality) and normalize the remaining $n - k$ vectors to form an orthonormal basis $\{v_1, \dots, v_n\}$ for $V$.
 - Verify $S_1 = \{v_{k+1}, \dots, v_n\} \subseteq W^\perp$ by orthonormality; for any $x \in W^\perp$, expand $x = \sum_{i=1}^n \langle x, v_i \rangle v_i$ and use $\langle x, v_i \rangle = 0$ ($1 \le i \le k$) to show $S_1$ spans $W^\perp$.
 - Conclude $\dim(V) = n = k + (n - k) = \dim(W) + \dim(W^\perp)$.
+<!--SR:!fsrs,2026-12-11T04:15:51.872Z,8,8.2956,1,2,1,0,0,2026-12-03T04:15:51.872Z-->

@@ -8,6 +8,7 @@ date_created: 2022-08-25
 Prove: Let $A \in \mathcal{M}_{m \times n}(F)$ and $b \in F^m$ such that $Ax = b$ is consistent. Then there exists a unique minimal solution $s$ to $Ax = b$, and $s$ is the unique solution to $Ax = b$ lying in $R(L_{A^*})$.
 #### Notes
 - Set $W = R(L_{A^*})$, so $W^\perp = N(L_A)$; take any solution $x$ to $Ax = b$ and decompose $x = s + y$ with $s \in W$ and $y \in W^\perp = N(L_A)$.
+<!--SR:!fsrs,2026-12-03T04:15:21.607Z,0,1.2931,5.11217071,1,1,0,0,2026-12-03T04:09:21.607Z-->
     
 - Verify that $s \in R(L_{A^*})$ is a solution to $Ax = b$:
     
