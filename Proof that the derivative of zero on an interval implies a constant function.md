@@ -10,3 +10,4 @@ Prove: If $g : A \to \mathbf{R}$ is differentiable on an interval $A$ and satisf
 - Choose arbitrary points $x, y \in A$ with $x < y$.
 - Apply the Mean value theorem to $g$ on $[x, y]$ to find $c \in (x, y)$ such that $\frac{g(y) - g(x)}{y - x} = g'(c)$.
 - Since $g'(c) = 0$, conclude $g(y) = g(x)$ for all $x, y \in A$, establishing $g(x) = k$.
+<!--SR:!fsrs,2026-12-12T01:08:58.262Z,8,8.2956,1,2,1,0,0,2026-12-04T01:08:58.262Z-->

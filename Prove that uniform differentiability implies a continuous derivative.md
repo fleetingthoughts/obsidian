@@ -7,6 +7,12 @@ date_created: 2026-10-03
 ---
 Prove: If $f$ is uniformly differentiable on an interval $A$, then $f'$ is continuous on $A$.
 #### Notes
-- Given $y \in A$ and $\epsilon > 0$, uniform differentiability yields $\delta > 0$ such that $0 < \vert{}x - y\vert{} < \delta \implies \left\vert{} \frac{f(x) - f(y)}{x - y} - f'(y) \right\vert{} < \epsilon/2$.
-- For any $z \in A$ with $0 < \vert{}z - y\vert{} < \delta$, uniform differentiability at $z$ yields $\left\vert{} \frac{f(y) - f(z)}{y - z} - f'(z) \right\vert{} < \epsilon/2$.
-- Combine inequalities via the triangle inequality to obtain $\vert{}f'(z) - f'(y)\vert{} < \epsilon$, establishing continuity of $f'$ at $y$.
+**Strategy:** Direct $\varepsilon$-$\delta$ proof showing $f'$ is uniformly continuous on $A$ by bridging $f'(x)$ and $f'(y)$ through their shared difference quotient.
+
+**Pivots:**
+- Fix $\varepsilon > 0$; choose $\delta > 0$ so $0 < |x - y| < \delta$ implies $\left|\frac{f(y) - f(x)}{y - x} - f'(x)\right| < \frac{\varepsilon}{2}$ for all $x, y \in A$ *(definition of uniform differentiability)*.
+- Swap $x$ and $y$ using $\frac{f(x) - f(y)}{x - y} = \frac{f(y) - f(x)}{y - x}$ to obtain $\left|\frac{f(y) - f(x)}{y - x} - f'(y)\right| < \frac{\varepsilon}{2}$ *(symmetry of the difference quotient)*.
+- Conclude $|f'(x) - f'(y)| \le \left|f'(x) - \frac{f(y) - f(x)}{y - x}\right| + \left|\frac{f(y) - f(x)}{y - x} - f'(y)\right| < \varepsilon$ whenever $|x - y| < \delta$ (trivially for $x = y$), establishing uniform continuity—and thus continuity—of $f'$ on $A$ *(triangle inequality)*.
+
+**Method:** Symmetric difference-quotient bridge.
+<!--SR:!fsrs,2026-12-04T01:09:00.591Z,0,0.212,6.4133,1,1,0,0,2026-12-04T01:08:00.591Z-->

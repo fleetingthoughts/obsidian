@@ -10,3 +10,4 @@ Prove: Let $f : [a, b] \to \mathbf{R}$ be continuous on $[a, b]$ and differentia
 - By the Extreme value theorem, continuous $f$ on compact $[a, b]$ attains a maximum and a minimum.
 - If both occur at the endpoints, $f(a) = f(b)$ implies $f$ is constant, yielding $f'(c) = 0$ for all $c \in (a, b)$.
 - If either the maximum or minimum occurs at an interior point $c \in (a, b)$, apply the Interior extremum theorem to deduce $f'(c) = 0$.
+<!--SR:!fsrs,2026-12-12T01:26:50.509Z,8,8.2956,1,2,1,0,0,2026-12-04T01:26:50.509Z-->
