@@ -11,7 +11,7 @@
     "convertFoldersToDecks": false,
     "burySiblingCards": false,
     "flashcardCardOrder": "NewFirstSequential",
-    "flashcardDeckOrder": "PrevDeckComplete_Random",
+    "flashcardDeckOrder": "PrevDeckComplete_Sequential",
     "convertClozePatternsToInputs": false,
     "convertHighlightsToClozes": true,
     "convertBoldTextToClozes": false,
