@@ -7,7 +7,7 @@ date_created: 2022-08-25
 ---
 Prove: Let $S = \{v_1, v_2, \dots, v_n\}$ be an orthonormal subset of an inner product space $V$. For any $x \in V$,
 
-$$\Vert{}x\Vert{}^2 \ge \sum_{i=1}^n \vert{}\langle x, v_i \rangle\vert{}^2.$$
+Prove the following: $$\Vert{}x\Vert{}^2 \ge \sum_{i=1}^n \vert{}\langle x, v_i \rangle\vert{}^2.$$
 #### Notes
 - Set $W = \text{span}(S)$ and decompose $x = u + z$ with $u = \sum_{i=1}^n \langle x, v_i \rangle v_i \in W$ and $z \in W^\perp$.
     
