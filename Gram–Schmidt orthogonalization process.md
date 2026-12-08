@@ -7,9 +7,17 @@ date_created: 2022-08-25
 ---
 Prove: Let $V$ be an inner product space and $S = \{w_1, w_2, \dots, w_n\}$ be a linearly independent subset of $V$. Define $S' = \{v_1, v_2, \dots, v_n\}$ by $v_1 = w_1$ and $$v_k = w_k - \sum_{j=1}^{k-1} \frac{\langle w_k, v_j \rangle}{\Vert{}v_j\Vert{}^2} v_j \quad \text{for } 2 \le k \le n.$$
 
-Then $S'$ is an orthogonal set of nonzero vectors such that $\text{span}(S') = \text{span}(S)$
+Prove: Let $V$ be an inner product space and $S = \{w_1, w_2, \dots, w_n\}$ be a linearly independent subset of $V$. Define $S' = \{v_1, v_2, \dots, v_n\}$ by $v_1 = w_1$ and
+$$v_k = w_k - \sum_{j=1}^{k-1} \frac{\langle w_k, v_j \rangle}{\|v_j\|^2} v_j \quad \text{for } 2 \le k \le n.$$
+Then $S'$ is an orthogonal set of nonzero vectors such that $\operatorname{span}(S') = \operatorname{span}(S)$.
 #### Notes
-- Induct on $n$. For $n = 1$, $v_1 = w_1 \neq 0$ by linear independence of $S$, and $\text{span}(S') = \text{span}(S)$.
+- **Strategy:** Use mathematical induction on $k$ ($1 \le k \le n$) to prove that $S'_k = \{v_1, \dots, v_k\}$ is an orthogonal set of nonzero vectors with $\operatorname{span}(S'_k) = \operatorname{span}(S_k)$, where $S_k = \{w_1, \dots, w_k\}$.
+- **Pivots:**
+  - Base case ($k = 1$): $v_1 = w_1 \ne 0$ (linear independence of $S$), so $S'_1$ is orthogonal and $\operatorname{span}(S'_1) = \operatorname{span}(S_1)$.
+  - Nonzero vector: Assuming the claim for $k - 1$, $v_k = 0$ forces $w_k \in \operatorname{span}(S'_{k-1}) = \operatorname{span}(S_{k-1})$, contradicting linear independence of $S_k$.
+  - Orthogonality: For $1 \le i \le k - 1$, $\langle v_k, v_i \rangle = \langle w_k, v_i \rangle - \sum_{j=1}^{k-1} \frac{\langle w_k, v_j \rangle}{\|v_j\|^2} \langle v_j, v_i \rangle = 0$ (linearity of the inner product and orthogonality of $S'_{k-1}$).
+  - Span equality: $S'_k \subseteq \operatorname{span}(S'_{k-1} \cup \{w_k\}) = \operatorname{span}(S_k)$, and $S'_k$ is linearly independent of size $k = \dim(\operatorname{span}(S_k))$ (nonzero orthogonal sets are linearly independent; subspace dimension equality).
+- **Method:** Induction with orthogonal projection subtraction and dimension counting.
     
 - Assume $S_{k-1}' = \{v_1, \dots, v_{k-1}\}$ is an orthogonal set of nonzero vectors with $\text{span}(S_{k-1}') = \text{span}(S_{k-1})$.
     
