@@ -18,6 +18,7 @@ Then $S'$ is an orthogonal set of nonzero vectors such that $\operatorname{span}
   - Orthogonality: For $1 \le i \le k - 1$, $\langle v_k, v_i \rangle = \langle w_k, v_i \rangle - \sum_{j=1}^{k-1} \frac{\langle w_k, v_j \rangle}{\|v_j\|^2} \langle v_j, v_i \rangle = 0$ (linearity of the inner product and orthogonality of $S'_{k-1}$).
   - Span equality: $S'_k \subseteq \operatorname{span}(S'_{k-1} \cup \{w_k\}) = \operatorname{span}(S_k)$, and $S'_k$ is linearly independent of size $k = \dim(\operatorname{span}(S_k))$ (nonzero orthogonal sets are linearly independent; subspace dimension equality).
 - **Method:** Induction with orthogonal projection subtraction and dimension counting.
+<!--SR:!fsrs,2026-12-08T02:15:39.442Z,0,1.2931,5.11217071,1,1,0,0,2026-12-08T02:09:39.442Z-->
     
 - Assume $S_{k-1}' = \{v_1, \dots, v_{k-1}\}$ is an orthogonal set of nonzero vectors with $\text{span}(S_{k-1}') = \text{span}(S_{k-1})$.
     
