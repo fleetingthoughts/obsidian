@@ -17,3 +17,4 @@ $$u = \sum_{i=1}^k \langle y, v_i \rangle v_i.$$
   3. For uniqueness, assume $y = u + z = u' + z'$ with $u, u' \in W$ and $z, z' \in W^\perp$, and rearrange to $u - u' = z' - z \in W \cap W^\perp$.
   4. Conclude $u - u' = z' - z = 0$ (warrant: $W \cap W^\perp = \{0\}$ by positive-definiteness of the inner product), so $u = u'$ and $z = z'$.
 - **Method:** Orthonormal-basis construction + subspace-intersection uniqueness
+<!--SR:!fsrs,2026-12-10T02:45:06.160Z,0,1.2931,5.11217071,1,1,0,0,2026-12-10T02:39:06.160Z-->
