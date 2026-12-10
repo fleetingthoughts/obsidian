@@ -12,3 +12,4 @@ For all $x, y, z \in V$ and $c \in F$:
 - $\langle cx, y \rangle = c \langle x, y \rangle$ (homogenous in the first element)
 - $\overline{\langle x, y \rangle} = \langle y, x \rangle$ (conjugate symmetric)
 - If $x \neq 0$, then $\langle x, x \rangle > 0$ (positive-definite)
+<!--SR:!fsrs,2026-12-18T03:02:03.612Z,8,8.2956,1,2,1,0,0,2026-12-10T03:02:03.612Z-->
