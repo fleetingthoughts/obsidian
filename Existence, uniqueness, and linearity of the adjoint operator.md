@@ -13,3 +13,4 @@ Prove: Let $V$ be a finite-dimensional inner product space and $T$ be a linear o
     $$\begin{aligned} \langle x, T^*(cy_1 + y_2) \rangle &= \langle T(x), cy_1 + y_2 \rangle \\ &= \overline{c}\langle T(x), y_1 \rangle + \langle T(x), y_2 \rangle \\ &= \overline{c}\langle x, T^*(y_1) \rangle + \langle x, T^*(y_2) \rangle \\ &= \langle x, cT^*(y_1) + T^*(y_2) \rangle \end{aligned}$$
 - Since $x \in V$ is arbitrary, conclude $T^*(cy_1 + y_2) = cT^*(y_1) + T^*(y_2)$.
 - To prove uniqueness, if $U: V \to V$ satisfies $\langle T(x), y \rangle = \langle x, U(y) \rangle$ for all $x, y \in V$, then $\langle x, T^*(y) - U(y) \rangle = 0$ for all $x \in V$, forcing $T^*(y) = U(y)$.
+<!--SR:!fsrs,2026-12-18T02:04:30.340Z,8,8.2956,1,2,1,0,0,2026-12-10T02:04:30.340Z-->
