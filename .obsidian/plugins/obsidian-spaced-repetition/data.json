@@ -54,7 +54,7 @@
     "initiallyExpandAllSubdecksInTree": true,
     "showContextInCards": true,
     "showIntervalInReviewButtons": true,
-    "flashcardHeightPercentage": 59.985632183908045,
+    "flashcardHeightPercentage": 59.98062015503876,
     "flashcardWidthPercentage": 60,
     "flashcardHeightPercentageMobile": 100,
     "flashcardWidthPercentageMobile": 100,
@@ -86,7 +86,7 @@
     "preferredDateFormatForNoteReviewQueue": "MMM DD YYYY",
     "preferredLocale": "-"
   },
-  "buryDate": "2026-12-21",
+  "buryDate": "2026-12-23",
   "buryList": [],
   "historyDeck": null,
   "scheduleData": {
