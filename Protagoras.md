@@ -16,4 +16,8 @@ status:
 rating out of 10:
 date_created: 2022-12-29
 ---
+[Flowchart for the arguments in Protagoras](Protagoras%20arguments.canvas)
 
+# Dramatis Personae
+fd
+# Dispositio

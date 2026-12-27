@@ -1,5 +1,5 @@
 views:
-  - type: list
+  - type: cards
     name: general reading
     filters:
       and:

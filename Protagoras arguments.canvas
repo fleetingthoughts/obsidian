@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"f52f1d44d3407b22","x":-508,"y":-290,"width":288,"height":110,"type":"text","text":"Socrates recounts to an unnamed friend a conversation he had with the \"wise\" Protagoras"},
+		{"id":"6abd23213e2e2072","x":-83,"y":1,"width":250,"height":60,"type":"text","text":"To be labelled a Sophist is embarassing"},
+		{"id":"4af132f5c5e127f4","x":-508,"y":-160,"width":288,"height":120,"type":"text","text":"Hippocrates, son of Apollodorus drags Socrates out of bed to see Protagoras"},
+		{"id":"f7e910bf50ce71af","x":-508,"y":1,"width":288,"height":79,"type":"text","text":"On the assumption that teaching is to turn you into something, Socrates asks what Protagoras teaches you to become which Hippocrates embarrasingly replies: a Sophist"},
+		{"id":"d9b84a441a304686","x":-508,"y":120,"width":250,"height":60,"type":"text","text":"We ask what a Sophist is and Hippocrates' answers a clever speaker. The answer is not sufficient because it is not a final one. You can only be a clever speaker on something you understand which is what Sophists fundamentally teach"},
+		{"id":"954bcee97b393471","x":-508,"y":220,"width":288,"height":80,"type":"text","text":"Socrates impresses the importance of education by framing it as the entrusting of one's soul."},
+		{"id":"b1977f8be7352939","x":-508,"y":340,"width":250,"height":60,"type":"text","text":"They arrive at Protagoras' house and announce their presence"},
+		{"id":"8446fe85b7a9ca0e","x":-489,"y":447,"width":250,"height":60,"type":"text","text":"Socrates asks if they would like to do this in public or not to which Protagoras responds they should do it in public while fully acknowledging the odium associated with the Sophists: Protagoras believes that knowledge was masked as poetry for that reason."}
+	],
+	"edges":[]
+}
