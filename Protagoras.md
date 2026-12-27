@@ -20,4 +20,8 @@ date_created: 2022-12-29
 
 # Dramatis Personae
 fd
-# Dispositio
+# Disposition
+
+# Terms
+- good. The things that are advantageous to people (333 e)
+- sensible. The characteristic of obtaining good
