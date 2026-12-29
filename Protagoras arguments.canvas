@@ -83,7 +83,7 @@
 		{"id":"108bbdb86a440060","fromNode":"c72fecab120ab687","fromSide":"right","toNode":"61a9dca818ff13f5","toSide":"left"},
 		{"id":"fe5a5f8d49b42913","fromNode":"c2e1a165688c0e6a","fromSide":"right","toNode":"61a9dca818ff13f5","toSide":"left"},
 		{"id":"8a42128886dda540","fromNode":"d84c83f0ff14c766","fromSide":"left","toNode":"61a9dca818ff13f5","toSide":"right","color":"4","label":"argument by contradiction"},
-		{"id":"ee6c0bfdf23783e8","fromNode":"d84c83f0ff14c766","fromSide":"left","toNode":"bf4f3ba15d015a7a","toSide":"bottom","color":"1"},
+		{"id":"ee6c0bfdf23783e8","fromNode":"d84c83f0ff14c766","fromSide":"left","toNode":"bf4f3ba15d015a7a","toSide":"bottom","color":"4"},
 		{"id":"93d722753938ef2a","fromNode":"6ec4ffcafeb6cd84","fromSide":"bottom","toNode":"d84c83f0ff14c766","toSide":"right"},
 		{"id":"46f1ca86c4887837","fromNode":"0129e0534ae4bb88","fromSide":"left","toNode":"907bab8df67488fd","toSide":"right"},
 		{"id":"7b99a62b266c4c00","fromNode":"d74be7f902b7d9c1","fromSide":"bottom","toNode":"907bab8df67488fd","toSide":"top"},
@@ -114,6 +114,9 @@
 		{"id":"e3896f21da9f9c6a","fromNode":"8f711fa2a4ed767b","fromSide":"bottom","toNode":"9d49d61f5a187172","toSide":"top"},
 		{"id":"ef531a9bb44fa077","fromNode":"8a9bd0ff8ebe157c","fromSide":"right","toNode":"2bc5664a5e36e0b3","toSide":"left"},
 		{"id":"17d8cb61aa25c8d2","fromNode":"2bc5664a5e36e0b3","fromSide":"bottom","toNode":"bcb5e8e7c5b7d3b8","toSide":"top"},
-		{"id":"ce185eb5d1e00709","fromNode":"9d49d61f5a187172","fromSide":"bottom","toNode":"bcb5e8e7c5b7d3b8","toSide":"top"}
+		{"id":"ce185eb5d1e00709","fromNode":"9d49d61f5a187172","fromSide":"bottom","toNode":"bcb5e8e7c5b7d3b8","toSide":"top"},
+		{"id":"00c42f1f136ae567","fromNode":"244bffe0039ed7c3","fromSide":"bottom","toNode":"61a9dca818ff13f5","toSide":"top"},
+		{"id":"99331af35e83d1fb","fromNode":"61a9dca818ff13f5","fromSide":"right","toNode":"bf4f3ba15d015a7a","toSide":"bottom","color":"4"},
+		{"id":"54e4309108fbf04c","fromNode":"61a9dca818ff13f5","fromSide":"left","toNode":"936684e1c791767b","toSide":"bottom","color":"1"}
 	]
 }
