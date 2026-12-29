@@ -39,7 +39,6 @@
 		{"id":"168f43f926b5be7a","type":"text","text":"All actions leading to pleasant and painless lives are honorable. Honorable is good and beneficial","x":-781,"y":5065,"width":247,"height":120},
 		{"id":"6c97c218141b52c9","type":"text","text":"\"Cowardice is ignorance of what is and is not to be feared\" (360d)","x":-625,"y":5295,"width":257,"height":120},
 		{"id":"45f6da719855fb7a","type":"text","text":"All virtues rely on wisdom","x":-638,"y":5695,"width":250,"height":60,"color":"4"},
-		{"id":"d0a23966a3a3af4a","type":"text","text":"It seems we flipped the script. Wisdom is conventionally teachable yet Socrates says virtues are not teachable.","x":-628,"y":5818,"width":260,"height":117,"color":"2"},
 		{"id":"d84c83f0ff14c766","type":"text","text":"Argument by contradiction: We show how ridiculous it is for action to be determined by pleasure. If we agree that pain and pleasure are the only measures of action, then they are synonymous. Therefore saying \"overcome by pleasure\" is synonymous with \"overcome by good\".","x":234,"y":4239,"width":358,"height":244},
 		{"id":"6ec4ffcafeb6cd84","type":"text","text":"We acknowledge pain and pleasure are still the only metrics for good and bad","x":672,"y":4015,"width":300,"height":115},
 		{"id":"0129e0534ae4bb88","type":"text","text":"Metaphor: Human action is a weighing of the scale by whether pleasure outweighs pain at which we call it bad. ","x":-84,"y":4583,"width":332,"height":158},
@@ -59,7 +58,8 @@
 		{"id":"a20b4db428190c95","type":"text","text":"People can be lacking in the parts","x":-470,"y":1906,"width":274,"height":121},
 		{"id":"25a2c087f59031ad","type":"text","text":"Virtue is the genus, courage, wisdom, etc.. are constituents differentiated by their function","x":-766,"y":1900,"width":264,"height":127},
 		{"id":"21edb64e9bb2cca4","type":"text","text":"Socrates pushes this point","x":-321,"y":1560,"width":250,"height":52},
-		{"id":"bcb5e8e7c5b7d3b8","type":"text","text":"Justice, piety, etc.. are all one thing: virtue necessary for citizenship ","x":-529,"y":1447,"width":296,"height":55,"color":"5"}
+		{"id":"bcb5e8e7c5b7d3b8","type":"text","text":"Justice, piety, etc.. are all one thing: virtue necessary for citizenship ","x":-529,"y":1447,"width":296,"height":55,"color":"5"},
+		{"id":"d0a23966a3a3af4a","type":"text","text":"It seems we flipped the script. Wisdom is conventionally teachable yet Socrates says virtues are not teachable.","x":-628,"y":5900,"width":260,"height":117,"color":"2"}
 	],
 	"edges":[
 		{"id":"ac11559e260ffe4b","fromNode":"705118982890c17a","fromSide":"bottom","toNode":"8f711fa2a4ed767b","toSide":"left"},
