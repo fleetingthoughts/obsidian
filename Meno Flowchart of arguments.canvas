@@ -71,7 +71,7 @@
 		{"id":"b9e574a34341887f","type":"text","text":"Socrates asserts opinion can be knowledge when it is tied down like a slave being useful when tied down.","x":1118,"y":4560,"width":250,"height":60},
 		{"id":"d24ae3ab6834c846","type":"text","text":"Virtue is either wisdom or a subset of knowledge","x":848,"y":4292,"width":250,"height":60,"color":"5"},
 		{"id":"ca73db446695fdad","type":"text","text":"Virtue is teachable","x":100,"y":4236,"width":250,"height":60},
-		{"id":"e6b03df000704a43","x":821,"y":5011,"width":1083,"height":609,"type":"file","file":"Pasted image 20261231010816.png"}
+		{"id":"f9683f46074dd526","x":681,"y":5043,"width":1026,"height":577,"type":"file","file":"Pasted image 20261231015016.png"}
 	],
 	"edges":[
 		{"id":"70af11dc4012de73","fromNode":"86f774a5b644e410","fromSide":"left","toNode":"397e4580542a8ba0","toSide":"right"},
