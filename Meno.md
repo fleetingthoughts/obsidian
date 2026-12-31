@@ -17,3 +17,14 @@ rating out of 10:
 date_created: 2022-12-29
 ---
 
+# Dramatic Personae
+- Socrates
+- Meno
+- Meno's slave
+
+# Dispositio
+
+# Verbora
+
+# Terms
+
